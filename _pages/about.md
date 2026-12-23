@@ -2,7 +2,6 @@
 layout: home
 title: about
 permalink: /
-subtitle: Most recently Chief AI Officer and Head of Labs at a cybersecurity and cyber-intelligence company based in Indonesia.
 image: prof_pic.jpg
 location: Greater Jakarta, Indonesia
 

@@ -6,7 +6,7 @@ layout: default
   <header class="home-hero">
     <div class="home-hero-text">
       <h1>{{ site.title }}</h1>
-      <p class="home-tagline">{{ page.subtitle }}</p>
+      {% if page.subtitle %}<p class="home-tagline">{{ page.subtitle }}</p>{% endif %}
       <div class="home-intro">{{ content }}</div>
       {% include home_links.liquid %}
     </div>
