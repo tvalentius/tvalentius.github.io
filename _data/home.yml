@@ -11,12 +11,14 @@ experience:
       defense. Shipped agentic workflows for security-critical use and defined the AI development lifecycle behind the
       company's ISO/IEC 42001 certification.
   - org: KADIN Indonesia
+    url: https://kadin.id/
     role: Board Member, Digital Ecosystem
     years: 2025 – 2026
     summary: >-
       Contributed to national dialogue on digital infrastructure and AI policy at the Indonesian Chamber of Commerce and
       Industry.
   - org: Kuasar
+    url: https://blog.google/intl/id-id/company-news/outreach-initiatives/dua-startup-asal-indonesia-lulus-dari-program-google-for-startups-ai-academy/
     role: Co-founder & CTO
     years: 2023 – 2026
     summary: Built emerging technology and products for the Indonesian market.
@@ -26,6 +28,7 @@ experience:
     years: 2024 – 2025
     summary: Connected regional tech talent with digital investment across Southeast Asia.
   - org: Antler Southeast Asia
+    url: https://www.antler.co/
     role: Entrepreneur in Residence (Technical Founder)
     years: "2024"
     summary: >-
@@ -33,14 +36,12 @@ experience:
   - org: Meta (Facebook)
     role: Program Manager, Developer Partnerships, Asia Pacific
     years: 2018 – 2022
-    summary: >-
-      Ran Developer Circles and Meta Spark (AR/VR) programs that grew developer adoption from 100K to 500K+ across APAC.
+    summary: Developer relations, looking after developer programs across Asia Pacific.
   - org: Earlier career
     years: 2008 – 2018
-    summary: >-
-      Ten years as a developer, from Flash games to digital campaigns for brands including BMW, Coca-Cola, IBM, and AMEX.
+    summary: From game development to digital campaigns for brands.
     roles: # one line each
-      - { org: Ogilvy Australia, role: "Senior Developer, then Development Team Lead", years: 2015 – 2018 }
+      - { org: Ogilvy Australia, url: "https://www.ogilvy.com.au/", role: "Senior Developer, then Development Team Lead", years: 2015 – 2018 }
       - { org: CDA Group, role: Senior Software Developer, years: 2014 – 2015 }
       - { org: MicroAd Indonesia, role: Interactive Developer, years: 2012 – 2013 }
       - { org: "Ace Viral, Trippert Labs, and others", role: Game Developer, years: 2008 – 2012 }

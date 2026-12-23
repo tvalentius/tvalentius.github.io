@@ -33,7 +33,7 @@ layout: default
             <ul class="home-earlier">
               {% for r in job.roles %}
                 <li class="home-row">
-                  <span>{{ r.org }} <span class="home-role">· {{ r.role }}</span></span>
+                  <span>{% if r.url %}<a href="{{ r.url }}">{{ r.org }}</a>{% else %}{{ r.org }}{% endif %} <span class="home-role">· {{ r.role }}</span></span>
                   <span class="home-date">{{ r.years }}</span>
                 </li>
               {% endfor %}
