@@ -34,10 +34,6 @@ experience:
     summary: >-
       Part of the SG17 cohort. Co-founded Veritas, an AI-powered health underwriting platform, securing Gen Re
       (Berkshire Hathaway) as design partner.
-  - org: GoNsave
-    role: Consulting CTO, then Advisor
-    years: 2023 – 2024
-    summary: A Singapore startup serving delivery riders across Singapore, Malaysia, and the Philippines.
   - org: Meta (Facebook)
     role: Program Manager, Developer Partnerships, Asia Pacific
     years: 2018 – 2022
@@ -48,11 +44,17 @@ experience:
     role: Senior Developer, then Development Team Lead
     years: 2015 – 2018
     summary: Led creative technologists building digital campaigns for BMW, Coca-Cola, IBM, and AMEX.
+  - org: Early career in games
+    role: Flash Game Developer
+    years: 2008 – 2012
+    summary: >-
+      Started out building viral web games at Ace Viral, then Facebook games including Tiki Farm at Trippert Labs
+      (acquired by Playdom) and CityFederation as an independent contractor.
 
 projects:
   - name: AnythingLLM Mobile
     url: https://github.com/Mintplex-Labs/anythingllm-mobile
-    role: Open-source contributor
+    role: Contributor
     summary: >-
       A local-first AI agent for Android and iOS that can run models on your phone. It works with your documents,
       searches the web, and keeps your chats on the device.
@@ -66,7 +68,7 @@ projects:
     stack: Python, Transformers
   - name: Indonesia TopoJSON
     url: https://github.com/tvalentius/Indonesia-topojson
-    role: Open source
+    role: Creator, MIT license
     summary: A map of Indonesia's cities and regencies (kota and kabupaten), ready to use with D3.
     stack: TopoJSON, D3.js
 
