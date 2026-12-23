@@ -70,21 +70,8 @@ projects:
     summary: A map of Indonesia's cities and regencies (kota and kabupaten), ready to use with D3.
     stack: TopoJSON, D3.js
 
-writing:
-  - title: Fine-Tuning an Open-Weight LLM for the SOC
-    url: https://zentara.co/blog/fine-tuning-llm-for-soc
-    date: Aug 2026
-    note: with Fridha Megantara and Alisha Deana Tabina
-  - title: LLM Refusal Behavior on Open-Weight Models
-    url: https://zentara.co/blog/llm-refusal-behavior
-    date: Jun 2026
-    note: with Alisha Deana Tabina
-  - title: Protecting Singapore's Fintech Industry from Autonomous Agentic AI Threats
-    url: https://zentara.co/blog/protecting-fintech-agentic-ai-systems-singapore
-    date: May 2026
-  - title: "Securing Agentic AI: Governance for Autonomous Systems"
-    url: https://zentara.co/blog/securing-agentic-ai-governance-for-autonomous-systems
-    date: Nov 2025
+# Leave empty to show "TBA". Each entry takes: title, url, date, note (optional)
+writing: []
 
 talks: # (md)
   - "[Securing Agentic AI Systems](https://zentara.co/events/webinar-securing-agentic-ai-systems), Zentara webinar, 2025"
@@ -100,8 +87,11 @@ community: # (md)
 
 certifications:
   - name: Software Engineering with Generative AI Agents
+    url: https://www.coursera.org/account/accomplishments/verify/Q2H7RU5R6M6H
     detail: Vanderbilt University, 2026
   - name: ISO/IEC 42001:2023 Lead Auditor
+    url: https://learn.mastermindassurance.com/certificates/v3pammedwu
     detail: AI management systems, 2025
   - name: ISO/IEC 27001:2022 Lead Auditor
+    url: https://learn.mastermindassurance.com/certificates/was1vc5jzt
     detail: Information security, 2025

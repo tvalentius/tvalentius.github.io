@@ -50,17 +50,21 @@ layout: default
 
   <section class="home-section" aria-labelledby="writing">
     <h2 id="writing">Writing</h2>
-    <ul class="home-list">
-      {% for post in home.writing %}
-        <li>
-          <div class="home-row">
-            <a href="{{ post.url }}">{{ post.title }}</a>
-            <span class="home-date">{{ post.date }}</span>
-          </div>
-          {% if post.note %}<p class="home-note">{{ post.note }}</p>{% endif %}
-        </li>
-      {% endfor %}
-    </ul>
+    {% if home.writing.size > 0 %}
+      <ul class="home-list">
+        {% for post in home.writing %}
+          <li>
+            <div class="home-row">
+              <a href="{{ post.url }}">{{ post.title }}</a>
+              <span class="home-date">{{ post.date }}</span>
+            </div>
+            {% if post.note %}<p class="home-note">{{ post.note }}</p>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="home-role">TBA</p>
+    {% endif %}
   </section>
 
   <section class="home-section" aria-labelledby="talks">
@@ -86,7 +90,7 @@ layout: default
     <ul class="home-list">
       {% for cert in home.certifications %}
         <li>
-          {{ cert.name }}
+          {% if cert.url %}<a href="{{ cert.url }}">{{ cert.name }}</a>{% else %}{{ cert.name }}{% endif %}
           <p class="home-note">{{ cert.detail }}</p>
         </li>
       {% endfor %}
