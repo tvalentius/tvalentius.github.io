@@ -7,16 +7,15 @@ experience:
     role: Chief AI Officer & Head of ZENTARA Labs
     years: 2025 – 2026
     summary: >-
-      Owned the AI product lifecycle across four product lines in cybersecurity, cyber intelligence, and defense,
-      and led a team of ten across engineering, research, design, and product. Shipped agentic workflows for
-      security-critical use, led applied AI safety research, and defined the AI development lifecycle behind the
+      Led a team of ten and the AI product lifecycle across four product lines in cybersecurity, cyber intelligence, and
+      defense. Shipped agentic workflows for security-critical use and defined the AI development lifecycle behind the
       company's ISO/IEC 42001 certification.
   - org: KADIN Indonesia
     role: Board Member, Digital Ecosystem
     years: 2025 – 2026
     summary: >-
-      Contributed to national-level dialogue on digital infrastructure, AI policy, and the growth of Indonesia's
-      technology sector at the Indonesian Chamber of Commerce and Industry.
+      Contributed to national dialogue on digital infrastructure and AI policy at the Indonesian Chamber of Commerce and
+      Industry.
   - org: Kuasar
     role: Co-founder & CTO
     years: 2023 – 2026
@@ -25,41 +24,26 @@ experience:
     url: https://www.digitaldistricts.org/
     role: Partner and CTO, ASEAN
     years: 2024 – 2025
-    summary: >-
-      A technology-ecosystem network founded by former Meta colleagues, connecting regional tech talent with digital
-      investment across Southeast Asia.
+    summary: Connected regional tech talent with digital investment across Southeast Asia.
   - org: Antler Southeast Asia
     role: Entrepreneur in Residence (Technical Founder)
     years: "2024"
     summary: >-
-      Part of the SG17 cohort. Co-founded Veritas, an AI-powered health underwriting platform, securing Gen Re
-      (Berkshire Hathaway) as design partner.
+      Co-founded Veritas, an AI-powered health underwriting platform, with Gen Re (Berkshire Hathaway) as design partner.
   - org: Meta (Facebook)
     role: Program Manager, Developer Partnerships, Asia Pacific
     years: 2018 – 2022
     summary: >-
-      Worked first with Developer Circles and later with Reality Labs on Meta Spark (AR/VR). Designed and ran programs
-      that grew developer adoption from 100K to 500K+ across APAC markets.
-  - org: Ogilvy Australia
-    role: Senior Developer, then Development Team Lead
-    years: 2015 – 2018
-    summary: Led creative technologists building digital campaigns for BMW, Coca-Cola, IBM, and AMEX.
-  - org: CDA Group
-    role: Senior Software Developer
-    years: 2014 – 2015
+      Ran Developer Circles and Meta Spark (AR/VR) programs that grew developer adoption from 100K to 500K+ across APAC.
+  - org: Earlier career
+    years: 2008 – 2018
     summary: >-
-      Built web, Android, and interactive desktop apps, and advised colleagues and brand clients on software solutions
-      to engage their customers.
-  - org: MicroAd Indonesia
-    role: Interactive Developer
-    years: 2012 – 2013
-    summary: Developed websites and interactive applications for brands including Mirai Ocha, Suntory, and Yuasa.
-  - org: Early career in games
-    role: Flash Game Developer
-    years: 2008 – 2012
-    summary: >-
-      Started out building viral web games at Ace Viral, then Facebook games including Tiki Farm at Trippert Labs
-      (acquired by Playdom) and CityFederation as an independent contractor.
+      Ten years as a developer, from Flash games to digital campaigns for brands including BMW, Coca-Cola, IBM, and AMEX.
+    roles: # one line each
+      - { org: Ogilvy Australia, role: "Senior Developer, then Development Team Lead", years: 2015 – 2018 }
+      - { org: CDA Group, role: Senior Software Developer, years: 2014 – 2015 }
+      - { org: MicroAd Indonesia, role: Interactive Developer, years: 2012 – 2013 }
+      - { org: "Ace Viral, Trippert Labs, and others", role: Game Developer, years: 2008 – 2012 }
 
 projects:
   - name: AnythingLLM Mobile

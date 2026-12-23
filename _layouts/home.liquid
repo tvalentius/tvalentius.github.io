@@ -16,8 +16,8 @@ layout: default
     </div>
   </header>
 
-  <section class="home-section" aria-labelledby="experience">
-    <h2 id="experience">Experience</h2>
+  <section class="home-section" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience</h2>
     <ol class="home-timeline">
       {% for job in home.experience %}
         <li>
@@ -27,15 +27,25 @@ layout: default
             </h3>
             <span class="home-date">{{ job.years }}</span>
           </div>
-          <p class="home-role">{{ job.role }}</p>
-          <p>{{ job.summary }}</p>
+          {% if job.role %}<p class="home-role">{{ job.role }}</p>{% endif %}
+          <p class="home-summary">{{ job.summary }}</p>
+          {% if job.roles %}
+            <ul class="home-earlier">
+              {% for r in job.roles %}
+                <li class="home-row">
+                  <span>{{ r.org }} <span class="home-role">· {{ r.role }}</span></span>
+                  <span class="home-date">{{ r.years }}</span>
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
         </li>
       {% endfor %}
     </ol>
   </section>
 
-  <section class="home-section" aria-labelledby="open-source">
-    <h2 id="open-source">Open Source</h2>
+  <section class="home-section" id="open-source" aria-labelledby="open-source-title">
+    <h2 id="open-source-title">Open Source</h2>
     <div class="home-cards">
       {% for project in home.projects %}
         <a class="home-card" href="{{ project.url }}">
@@ -48,8 +58,8 @@ layout: default
     </div>
   </section>
 
-  <section class="home-section" aria-labelledby="writing">
-    <h2 id="writing">Writing</h2>
+  <section class="home-section" id="writing" aria-labelledby="writing-title">
+    <h2 id="writing-title">Writing</h2>
     {% if home.writing.size > 0 %}
       <ul class="home-list">
         {% for post in home.writing %}
@@ -67,8 +77,8 @@ layout: default
     {% endif %}
   </section>
 
-  <section class="home-section" aria-labelledby="talks">
-    <h2 id="talks">Talks & Community</h2>
+  <section class="home-section" id="talks" aria-labelledby="talks-title">
+    <h2 id="talks-title">Talks & Community</h2>
     <div>
       <h3>Talks and teaching</h3>
       <ul class="home-list">
@@ -85,8 +95,8 @@ layout: default
     </div>
   </section>
 
-  <section class="home-section" aria-labelledby="certifications">
-    <h2 id="certifications">Certifications</h2>
+  <section class="home-section" id="certifications" aria-labelledby="certifications-title">
+    <h2 id="certifications-title">Certifications</h2>
     <ul class="home-list">
       {% for cert in home.certifications %}
         <li>
@@ -97,8 +107,8 @@ layout: default
     </ul>
   </section>
 
-  <section class="home-section" aria-labelledby="contact">
-    <h2 id="contact">Contact</h2>
+  <section class="home-section" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
     <div>
       <p class="home-contact">The best way to reach me is by email or LinkedIn.</p>
       <p>Based in {{ page.location }}. I work in English and Bahasa Indonesia.</p>

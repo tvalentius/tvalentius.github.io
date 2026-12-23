@@ -147,11 +147,8 @@ footer.sticky-bottom {
 
 // Sections
 
-.home h2 {
-  scroll-margin-top: 7rem;
-}
-
 .home-section {
+  scroll-margin-top: 2.5rem;
   display: grid;
   gap: 1.5rem;
   padding: 3rem 0;
@@ -195,7 +192,7 @@ footer.sticky-bottom {
 
 .home-timeline > li {
   position: relative;
-  padding: 0 0 2.25rem 1.75rem;
+  padding: 0 0 1.75rem 1.75rem;
 
   // connecting line
   &::before {
@@ -233,9 +230,18 @@ footer.sticky-bottom {
     }
   }
 
-  > p:last-child {
+  > .home-summary {
     max-width: 65ch;
-    margin-top: 0.5rem;
+    margin-top: 0.375rem;
+  }
+}
+
+.home .home-earlier {
+  margin-top: 0.75rem;
+
+  > li {
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--home-line);
   }
 }
 
