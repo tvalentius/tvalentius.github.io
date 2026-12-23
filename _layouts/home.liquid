@@ -1,0 +1,104 @@
+---
+layout: default
+---
+{% assign home = site.data.home %}
+<div class="home">
+  <header class="home-hero">
+    <div class="home-hero-text">
+      <h1>{{ site.title }}</h1>
+      <p class="home-tagline">{{ page.subtitle }}</p>
+      <div class="home-intro">{{ content }}</div>
+      {% include home_links.liquid %}
+    </div>
+    <div class="home-portrait">
+      {% assign portrait = page.image | prepend: 'assets/img/' %}
+      {% include figure.liquid loading="eager" path=portrait sizes="(min-width: 768px) 280px, 160px" alt=site.title cache_bust=true %}
+    </div>
+  </header>
+
+  <section class="home-section" aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <ol class="home-timeline">
+      {% for job in home.experience %}
+        <li>
+          <div class="home-row">
+            <h3>
+              {% if job.url %}<a href="{{ job.url }}">{{ job.org }}</a>{% else %}{{ job.org }}{% endif %}
+            </h3>
+            <span class="home-date">{{ job.years }}</span>
+          </div>
+          <p class="home-role">{{ job.role }}</p>
+          <p>{{ job.summary }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="home-section" aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <div class="home-cards">
+      {% for project in home.projects %}
+        <a class="home-card" href="{{ project.url }}">
+          <h3>{{ project.name }}</h3>
+          <p class="home-role">{{ project.role }}</p>
+          <p>{{ project.summary }}</p>
+          <p class="home-stack">{{ project.stack }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="writing">
+    <h2 id="writing">Writing</h2>
+    <ul class="home-list">
+      {% for post in home.writing %}
+        <li>
+          <div class="home-row">
+            <a href="{{ post.url }}">{{ post.title }}</a>
+            <span class="home-date">{{ post.date }}</span>
+          </div>
+          {% if post.note %}<p class="home-note">{{ post.note }}</p>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="home-section" aria-labelledby="talks">
+    <h2 id="talks">Talks & Community</h2>
+    <div>
+      <h3>Talks and teaching</h3>
+      <ul class="home-list">
+        {% for talk in home.talks %}
+          <li>{{ talk | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+        {% endfor %}
+      </ul>
+      <h3>Community</h3>
+      <ul class="home-list">
+        {% for item in home.community %}
+          <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="certifications">
+    <h2 id="certifications">Certifications</h2>
+    <ul class="home-list">
+      {% for cert in home.certifications %}
+        <li>
+          {{ cert.name }}
+          <p class="home-note">{{ cert.detail }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="home-section" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <div>
+      <p class="home-contact">The best way to reach me is by email or LinkedIn.</p>
+      <p>Based in {{ page.location }}. I work in English and Bahasa Indonesia.</p>
+      {% include home_links.liquid %}
+    </div>
+  </section>
+</div>

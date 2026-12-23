@@ -1,0 +1,107 @@
+# Content for the homepage. The intro text lives in _pages/about.md.
+# Text fields marked (md) accept Markdown.
+
+experience:
+  - org: Zentara
+    url: https://zentara.co
+    role: Chief AI Officer & Head of ZENTARA Labs
+    years: 2025 – 2026
+    summary: >-
+      Owned the AI product lifecycle across four product lines in cybersecurity, cyber intelligence, and defense,
+      and led a team of ten across engineering, research, design, and product. Shipped agentic workflows for
+      security-critical use, led applied AI safety research, and defined the AI development lifecycle behind the
+      company's ISO/IEC 42001 certification.
+  - org: KADIN Indonesia
+    role: Board Member, Digital Ecosystem
+    years: 2025 – 2026
+    summary: >-
+      Contributed to national-level dialogue on digital infrastructure, AI policy, and the growth of Indonesia's
+      technology sector at the Indonesian Chamber of Commerce and Industry.
+  - org: Kuasar
+    role: Co-founder & CTO
+    years: 2023 – 2026
+    summary: Built emerging technology and products for the Indonesian market.
+  - org: Digital Districts
+    url: https://www.digitaldistricts.org/
+    role: Partner and CTO, ASEAN
+    years: 2024 – 2025
+    summary: >-
+      A technology-ecosystem network founded by former Meta colleagues, connecting regional tech talent with digital
+      investment across Southeast Asia.
+  - org: Antler Southeast Asia
+    role: Entrepreneur in Residence (Technical Founder)
+    years: "2024"
+    summary: >-
+      Part of the SG17 cohort. Co-founded Veritas, an AI-powered health underwriting platform, securing Gen Re
+      (Berkshire Hathaway) as design partner.
+  - org: GoNsave
+    role: Consulting CTO, then Advisor
+    years: 2023 – 2024
+    summary: A Singapore startup serving delivery riders across Singapore, Malaysia, and the Philippines.
+  - org: Meta (Facebook)
+    role: Program Manager, Developer Partnerships, Asia Pacific
+    years: 2018 – 2022
+    summary: >-
+      Worked first with Developer Circles and later with Reality Labs on Meta Spark (AR/VR). Designed and ran programs
+      that grew developer adoption from 100K to 500K+ across APAC markets.
+  - org: Ogilvy Australia
+    role: Senior Developer, then Development Team Lead
+    years: 2015 – 2018
+    summary: Led creative technologists building digital campaigns for BMW, Coca-Cola, IBM, and AMEX.
+
+projects:
+  - name: AnythingLLM Mobile
+    url: https://github.com/Mintplex-Labs/anythingllm-mobile
+    role: Open-source contributor
+    summary: >-
+      A local-first AI agent for Android and iOS that can run models on your phone. It works with your documents,
+      searches the web, and keeps your chats on the device.
+    stack: TypeScript, Android, iOS
+  - name: IndoBERT News Category
+    url: https://huggingface.co/tvalentius/indobert-news-category
+    role: Published model
+    summary: >-
+      Sorts Indonesian news into eight categories, with 86% accuracy on held-out articles and 82.5% on articles
+      published later.
+    stack: Python, Transformers
+  - name: Indonesia TopoJSON
+    url: https://github.com/tvalentius/Indonesia-topojson
+    role: Open source
+    summary: A map of Indonesia's cities and regencies (kota and kabupaten), ready to use with D3.
+    stack: TopoJSON, D3.js
+
+writing:
+  - title: Fine-Tuning an Open-Weight LLM for the SOC
+    url: https://zentara.co/blog/fine-tuning-llm-for-soc
+    date: Aug 2026
+    note: with Fridha Megantara and Alisha Deana Tabina
+  - title: LLM Refusal Behavior on Open-Weight Models
+    url: https://zentara.co/blog/llm-refusal-behavior
+    date: Jun 2026
+    note: with Alisha Deana Tabina
+  - title: Protecting Singapore's Fintech Industry from Autonomous Agentic AI Threats
+    url: https://zentara.co/blog/protecting-fintech-agentic-ai-systems-singapore
+    date: May 2026
+  - title: "Securing Agentic AI: Governance for Autonomous Systems"
+    url: https://zentara.co/blog/securing-agentic-ai-governance-for-autonomous-systems
+    date: Nov 2025
+
+talks: # (md)
+  - "[Securing Agentic AI Systems](https://zentara.co/events/webinar-securing-agentic-ai-systems), Zentara webinar, 2025"
+  - "IT & AI risk management, teaching and startup mentoring at Institut Teknologi Batam and State Polytechnic of Batam, 2025"
+  - "Integrating Atlassian Tools with Your Workflow, ACE Jakarta"
+  - "Building AI-First Teams: Integrating LLMs with RAG for Modern Collaboration Tools, ProgrezCon"
+  - "Google APAC AI Academy, 2024"
+
+community: # (md)
+  - "Atlassian Community Champion, organizing [ACE Jakarta](https://ace.atlassian.com/jakarta), 2025 – present"
+  - "Community Lead, [Developer Circles Bali](https://www.facebook.com/groups/DevCBali/), 2017 – 2018"
+  - "Co-initiator and organizer, [BaliJS](https://bali.js.org/), 2015 – 2018"
+
+certifications:
+  - name: Software Engineering with Generative AI Agents
+    detail: Vanderbilt University, 2026
+  - name: ISO/IEC 42001:2023 Lead Auditor
+    detail: AI management systems, 2025
+  - name: ISO/IEC 27001:2022 Lead Auditor
+    detail: Information security, 2025
